@@ -3,7 +3,7 @@ This Privacy Policy describes the information collected by NaplanPro through our
 We do not collect Information with our applications:
 When you download and use our mobile applications, we don’t require you to provide any information.
 
-# Location:
+### Location:
 We do not use or collect your geographic location.
 
 # Advertising:
